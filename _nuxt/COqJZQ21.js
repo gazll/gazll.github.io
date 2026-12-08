@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{U as e,nt as t}from"#entry";import{t as n}from"./iTcbxpOR.js";import{t as r}from"./BmP83cE4.js";var i={};function a(r,i){return t(),e(n,{collection:`case-studies`})}var o=r(i,[[`render`,a]]);export{o as default};

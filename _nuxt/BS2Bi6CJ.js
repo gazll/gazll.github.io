@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{C as e,J as t,U as n,nt as r,yt as i}from"#entry";import{t as a}from"./BmruEWFO.js";var o=t({__name:`[slug]`,setup(t){let o=e();return(e,t)=>(r(),n(a,{collection:`homelab`,slug:String(i(o).params.slug)},null,8,[`slug`]))}});export{o as default};
