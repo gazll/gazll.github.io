@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{K as e,S as t,V as n,_t as r,et as i}from"#entry";import{t as a}from"./BhXo-SLl.js";var o=e({__name:`[slug]`,setup(e){let o=t();return(e,t)=>(i(),n(a,{collection:`photography`,slug:String(r(o).params.slug)},null,8,[`slug`]))}});export{o as default};
